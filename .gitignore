@@ -1,0 +1,4 @@
+*.mp4
+*.pt
+output/
+__pycache__/
